@@ -1,20 +1,20 @@
 {
-  "name": "krakenex",
-  "package": "krakenex",
-  "version": "1.0.0",
-  "title": "مكتبة krakenex — مكتبة krakenex للغة APL للغة APL",
-  "description": "مكتبة krakenex للغة APL. كلمات عربية للغة APL تلف حزمة krakenex.",
-  "entry": "krakenex_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "krakenex"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "krakenex"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-krakenex"
+ "name": "krakenex",
+ "package": "krakenex",
+ "version": "1.0.0",
+ "title": "مكتبة krakenex للغة APL",
+ "description": "مكتبة krakenex للغة APL. كلمات عربية للغة APL تلف حزمة krakenex.",
+ "entry": "krakenex_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "krakenex"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "krakenex"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-krakenex"
 }
