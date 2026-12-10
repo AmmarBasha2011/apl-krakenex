@@ -3,7 +3,7 @@
  "package": "krakenex",
  "version": "1.0.0",
  "title": "مكتبة krakenex للغة APL",
- "description": "مكتبة krakenex للغة APL. كلمات عربية للغة APL تلف حزمة krakenex.",
+ "description": "التداول في منصة Kraken بأسماء عربية: خيارات الاستجابة وإغلاق الاتصال.",
  "entry": "krakenex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
